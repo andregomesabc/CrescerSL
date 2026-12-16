@@ -191,5 +191,5 @@ img{max-width:100%}
 .demo-img{width:100%;height:auto;border-radius:14px;border:1px solid var(--borda);margin-bottom:18px;display:block}
 .secao h1{line-height:1.12;margin-bottom:6px}
 
-.demo-destaque{margin-top:20px;padding-left:16px;border-left:3px solid var(--laranja);
+.cartao p.demo-destaque{margin-top:20px;padding-left:16px;border-left:3px solid var(--laranja);
   color:var(--dourado);font-size:1rem;font-weight:700;line-height:1.55}
