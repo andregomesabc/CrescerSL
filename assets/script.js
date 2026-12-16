@@ -69,7 +69,7 @@
     document.getElementById("calc-frase").textContent =
       "Na prática: " + colab + " colaborador(es) deixam de gastar " +
       liberadas.toLocaleString("pt-BR", { maximumFractionDigits: 0 }) +
-      "h por mês com a parte repetitiva e ganham esse tempo de volta para atendimento e estratégia. Ninguém sai da empresa — o trabalho é que fica mais inteligente.";
+      "h por mês com a parte repetitiva e ganham esse tempo de volta para atendimento e estratégia.";
     simulacao = "Simulação da calculadora (" + tarefaAtual + "): " + colab + " colaborador(es), " + horas +
       "h/dia em tarefa repetitiva, " + dias + " dias/mês, custo de " + dinheiro(custo) +
       "/hora, tempo devolvido de " + reducao + "% = " +
