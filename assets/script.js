@@ -94,7 +94,9 @@
       e.preventDefault();
       var dados = new FormData(form);
       var texto = "Olá! Sou *" + dados.get("nome") + "* e vim pelo site da CrescerSL.\n\n" +
-        "*Procuro:* " + dados.get("servico") + "\n\n" +
+        "*Procuro:* " + dados.get("servico") + "\n" +
+        (dados.get("empresa") ? "*Empresa:* " + dados.get("empresa") + "\n" : "") +
+        (dados.get("segmento") ? "*Segmento:* " + dados.get("segmento") + "\n" : "") + "\n" +
         (dados.get("descricao") ? "*Detalhes:*\n" + dados.get("descricao") + "\n\n" : "") +
         "*Meu WhatsApp:* " + dados.get("whatsapp") + "\n" +
         "*Meu e-mail:* " + dados.get("email");
@@ -109,7 +111,9 @@
             email: dados.get("email"),
             whatsapp: dados.get("whatsapp"),
             servico: dados.get("servico"),
-            descricao: dados.get("descricao"),
+            empresa: dados.get("empresa"),
+            segmento: dados.get("segmento"),
+            descricao: String(dados.get("descricao") || "").replace(simulacao, "").trim(),
             simulacao: simulacao,
             origem: location.href,
             empresa_site: dados.get("empresa_site")
