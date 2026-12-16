@@ -101,7 +101,7 @@ img{max-width:100%}
 .calc-resultado small{display:block;color:var(--suave);margin-top:12px}
 .faq details{background:var(--superficie);border:1px solid var(--borda);border-radius:14px;
   padding:18px 22px;margin-bottom:12px}
-.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+.faq summary{cursor:pointer;font-weight:600;font-size:1rem;color:#e8e8ec;letter-spacing:.01em}
 .faq summary:hover{color:var(--laranja)}
 .faq p{color:var(--suave);margin-top:10px}
 .formulario{display:grid;gap:16px;max-width:640px;background:linear-gradient(160deg,#1a1a1f,#101013);

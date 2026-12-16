@@ -96,7 +96,7 @@
       var texto = "Olá! Sou " + dados.get("nome") + " e vim pelo site da CrescerSL.\n" +
         "Procuro: " + dados.get("servico") + "\n" +
         (dados.get("descricao") ? dados.get("descricao") + "\n" : "") +
-        "Meu WhatsApp: " + dados.get("whatsapp");
+        "Meu WhatsApp: " + dados.get("whatsapp") + "\nMeu e-mail: " + dados.get("email");
       window.open("https://wa.me/5511993198292?text=" + encodeURIComponent(texto), "_blank");
     });
   }
