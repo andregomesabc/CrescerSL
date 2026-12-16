@@ -162,3 +162,12 @@ img{max-width:100%}
   .rodape img{height:100px}
   .whats-flutuante{width:56px;height:56px;right:16px;bottom:16px}
 }
+
+.link-cartao{color:var(--laranja);font-weight:800;text-decoration:none}
+.link-cartao:hover{color:var(--dourado)}
+.pagina-servico h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px}
+.pagina-servico h2{margin:38px 0 14px}
+.lista-servico{list-style:none;display:grid;gap:12px;margin-bottom:26px}
+.lista-servico li{background:var(--superficie);border:1px solid var(--borda);border-radius:14px;
+  padding:16px 20px 16px 48px;position:relative;color:var(--suave)}
+.lista-servico li::before{content:"✓";position:absolute;left:18px;color:var(--laranja);font-weight:900}
