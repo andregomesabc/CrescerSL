@@ -193,3 +193,14 @@ img{max-width:100%}
 
 .cartao p.demo-destaque{margin-top:20px;padding-left:16px;border-left:3px solid var(--laranja);
   color:var(--dourado);font-size:1rem;font-weight:700;line-height:1.55}
+
+/* Páginas de texto (privacidade, termos, 404) */
+.pagina-legal{max-width:820px;margin:0 auto}
+.pagina-legal h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:10px}
+.pagina-legal h2{color:var(--dourado);margin:34px 0 10px;font-size:1.3rem}
+.pagina-legal p,.pagina-legal li{color:var(--suave);margin-bottom:12px}
+.pagina-legal ul{padding-left:22px;margin-bottom:12px}
+.pagina-legal a{color:var(--laranja);font-weight:700}
+.pagina-legal .atualizado{color:var(--laranja);font-weight:700}
+.formulario small a{color:var(--laranja);font-weight:700}
+.rodape-links{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-bottom:16px}
