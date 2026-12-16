@@ -93,7 +93,19 @@
   <section id="calculadora" class="secao">
     <p class="selo">Calculadora de economia</p>
     <h2>Quanto tempo a automação pode liberar?</h2>
-    <p class="texto-secao">Mexa nos valores e veja a estimativa. É uma simulação para você ter noção — o resultado real depende do seu processo.</p>
+    <p class="texto-secao">A automação <strong>não substitui ninguém</strong>: ela tira a parte repetitiva do trabalho e devolve esse tempo para a sua equipe focar no atendimento e na parte estratégica do negócio. Escolha a tarefa, mexa nos valores e veja a estimativa.</p>
+    <div class="calc-tarefas" role="group" aria-label="Qual tarefa repetitiva consome o tempo da sua equipe?">
+      <button type="button" class="calc-tarefa ativa" data-tarefa="atendimento">Responder as mesmas perguntas</button>
+      <button type="button" class="calc-tarefa" data-tarefa="agendamento">Confirmar agendamentos</button>
+      <button type="button" class="calc-tarefa" data-tarefa="planilha">Lançar dados em planilha</button>
+      <button type="button" class="calc-tarefa" data-tarefa="cobranca">Cobrar e lembrar vencimentos</button>
+      <button type="button" class="calc-tarefa" data-tarefa="orcamento">Montar orçamentos repetidos</button>
+      <button type="button" class="calc-tarefa" data-tarefa="redes">Responder redes sociais</button>
+    </div>
+    <div class="calc-explicacao" aria-live="polite">
+      <p><strong>O que a CrescerSL aplica:</strong> <span id="calc-aplica"></span></p>
+      <p><strong>Sua equipe continua:</strong> <span id="calc-equipe"></span></p>
+    </div>
     <div class="calculadora">
       <div class="calc-campos">
         <label>Colaboradores na tarefa <output id="calc-colab-saida">3</output>
@@ -104,15 +116,17 @@
           <input type="range" id="calc-dias" min="15" max="30" value="22"></label>
         <label>Custo médio da hora (R$) <output id="calc-custo-saida">40</output>
           <input type="range" id="calc-custo" min="10" max="200" step="5" value="40"></label>
-        <label>Redução estimada com automação (%) <output id="calc-reducao-saida">50</output>
+        <label>Tempo devolvido com automação (%) <output id="calc-reducao-saida">50</output>
           <input type="range" id="calc-reducao" min="10" max="90" step="5" value="50"></label>
       </div>
       <div class="calc-resultado" aria-live="polite">
-        <p>Horas liberadas por mês</p><strong id="calc-horas-liberadas">66 h</strong>
+        <p>Tempo devolvido por mês</p><strong id="calc-horas-liberadas">66 h</strong>
         <p>Economia estimada por mês</p><strong id="calc-economia-mes">R$ 2.640</strong>
         <p>Economia estimada por ano</p><strong id="calc-economia-ano">R$ 31.680</strong>
         <a class="botao" href="#orcamento" id="calc-orcamento">Solicitar orçamento com esta simulação</a>
-        <small>Estimativa ilustrativa, sem custo de implantação.</small>
+        <p class="calc-frase" id="calc-frase"></p>
+        <details class="calc-como"><summary>Como calculamos</summary>
+        <p>Colaboradores × horas por dia × dias no mês × percentual de tempo devolvido = horas devolvidas. Multiplicando pelo custo da hora, sai a economia estimada. É uma simulação para você ter noção — o resultado real depende do seu processo, e o custo de implantação é combinado no orçamento.</p></details>
       </div>
     </div>
   </section>
