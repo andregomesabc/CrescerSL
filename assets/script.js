@@ -93,10 +93,11 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var dados = new FormData(form);
-      var texto = "Olá! Sou " + dados.get("nome") + " e vim pelo site da CrescerSL.\n" +
-        "Procuro: " + dados.get("servico") + "\n" +
-        (dados.get("descricao") ? dados.get("descricao") + "\n" : "") +
-        "Meu WhatsApp: " + dados.get("whatsapp") + "\nMeu e-mail: " + dados.get("email");
+      var texto = "Olá! Sou *" + dados.get("nome") + "* e vim pelo site da CrescerSL.\n\n" +
+        "*Procuro:* " + dados.get("servico") + "\n\n" +
+        (dados.get("descricao") ? "*Detalhes:*\n" + dados.get("descricao") + "\n\n" : "") +
+        "*Meu WhatsApp:* " + dados.get("whatsapp") + "\n" +
+        "*Meu e-mail:* " + dados.get("email");
       window.open("https://wa.me/5511993198292?text=" + encodeURIComponent(texto), "_blank");
     });
   }
