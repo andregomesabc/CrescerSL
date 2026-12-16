@@ -1,4 +1,3 @@
-# Base atual: prévia no GitHub Pages. Trocar para o domínio final na publicação no Cloudflare.
 User-agent: *
 Allow: /
-Sitemap: https://andregomesabc.github.io/CrescerSL/sitemap.xml
+Sitemap: https://crescersl.pages.dev/sitemap.xml

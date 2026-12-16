@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Base atual: prévia no GitHub Pages. Trocar para o domínio final na publicação no Cloudflare. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://andregomesabc.github.io/CrescerSL/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/portfolio.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/servicos/inteligencia-artificial.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/servicos/automacao.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/servicos/desenvolvimento.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/servicos/transformacao-digital.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/privacidade.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://andregomesabc.github.io/CrescerSL/termos.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/portfolio.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/servicos/inteligencia-artificial.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/servicos/automacao.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/servicos/desenvolvimento.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/servicos/transformacao-digital.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/privacidade.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://crescersl.pages.dev/termos.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
