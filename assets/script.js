@@ -98,6 +98,25 @@
         (dados.get("descricao") ? "*Detalhes:*\n" + dados.get("descricao") + "\n\n" : "") +
         "*Meu WhatsApp:* " + dados.get("whatsapp") + "\n" +
         "*Meu e-mail:* " + dados.get("email");
+      // Grava na planilha ao mesmo tempo, sem travar o WhatsApp se falhar.
+      try {
+        fetch("https://script.google.com/macros/s/AKfycbzCfAUjSkhg3_nIu_KGercve-Pl2snJWvLi0PIymYr17f79o69_PeLUJDY5cN4kH3YE/exec", {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({
+            nome: dados.get("nome"),
+            email: dados.get("email"),
+            whatsapp: dados.get("whatsapp"),
+            servico: dados.get("servico"),
+            descricao: dados.get("descricao"),
+            simulacao: simulacao,
+            origem: location.href,
+            empresa_site: dados.get("empresa_site")
+          }),
+          keepalive: true
+        }).catch(function () {});
+      } catch (e) {}
       window.open("https://wa.me/5511993198292?text=" + encodeURIComponent(texto), "_blank");
     });
   }
