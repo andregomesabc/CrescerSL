@@ -111,8 +111,8 @@ img{max-width:100%}
   border:1px solid var(--borda);border-radius:12px;padding:13px 15px;font:inherit}
 .formulario input:focus,.formulario select:focus,.formulario textarea:focus{
   outline:2px solid var(--laranja);border-color:transparent}
-.formulario button{border:0;cursor:pointer;font:inherit}
-.formulario small{color:var(--suave)}
+.formulario button{border:0;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:800}
+.formulario small{color:var(--suave);text-align:center}
 .cta-final{text-align:center;padding:clamp(48px,8vw,88px) 20px;
   background:radial-gradient(640px 340px at 50% 0%,rgba(255,101,0,.22),transparent 65%)}
 .cta-final h2{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:14px}
